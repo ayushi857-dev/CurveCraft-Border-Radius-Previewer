@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Border Radius Previewer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>Border Radius Previewer</h1>
+
+    <section class="panel">
+      <div class="preview"><div class="shape" id="shape"></div></div>
+
+      <div class="corner-row" id="corners">
+        <button class="on" data-c="all">All</button>
+        <button data-c="tl">Top-left</button>
+        <button data-c="tr">Top-right</button>
+        <button data-c="br">Bottom-right</button>
+      </div>
+      <div class="corner-row" style="grid-template-columns:1fr 1fr 1fr 1fr; margin-top:8px">
+        <button data-c="bl">Bottom-left</button>
+        <button data-c="tl-br">TL + BR</button>
+        <button data-c="tr-bl">TR + BL</button>
+        <button data-c="reset">Reset</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="slider-row">
+        <label>Radius <b id="val">24</b><span>px</span></label>
+        <input type="range" id="radius" min="0" max="100" value="24" />
+      </div>
+      <div class="unit" id="unit">
+        <button class="on" data-u="px">px</button>
+        <button data-u="%">%</button>
+      </div>
+
+      <div class="presets" id="presets"></div>
+
+      <div class="code">
+        <span id="css">border-radius: 24px;</span>
+        <button class="copy" id="copy">Copy</button>
+      </div>
+      <button class="btn" id="random">🎲 Random shape</button>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
